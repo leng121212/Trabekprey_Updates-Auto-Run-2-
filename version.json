@@ -1,8 +1,8 @@
 {
-  "version": "2.1.9",
-  "name": "Trabekprey-Dubbing Ultra 2 v2.1.9",
-  "release_date": "2026-10-03",
-  "changelog": "• កែសម្រួលបញ្ហា Render/Export Timeout (600s) លើវីដេអូវែងៗ (Merged Episodes) ឱ្យរលូន ១០០%\n• បង្កើនល្បឿន Export ដោយប្រើ Lossless Streamcopy (< 1 វិនាទី) រក្សាគុណភាពដើម ១០០%\n• ជួសជុលបញ្ហា Probe Video Info ដោយប្រើ FFmpeg ផ្ទាល់ (លឿន និងសុក្រឹត)\n• ការពារ FFmpeg Infinite Loop ដោយប្រើ Dynamic Timeout និង Trim Audio ស្វ័យប្រវត្ត",
+  "version": "2.2.0",
+  "name": "Trabekprey-Dubbing Ultra 2 v2.2.0",
+  "release_date": "2026-10-14",
+  "changelog": "• ធ្វើបច្ចុប្បន្នភាព EdgeTTS ទៅកាន់ v7.3.1 ដោះស្រាយបញ្ហា 0/N Cues (WebSocket Handshake 403 Forbidden)\n• ជួសជុលបញ្ហា Demucs [WinError 1114] c10.dll ដោយរៀបចំ Pre-load PyTorch មុន PyQt5 និង Fallback CPU\n• កែសម្រួលប្រព័ន្ធជូនដំណឹងបញ្ចប់ការងារឱ្យបង្ហាញស្ថានភាពជាក់ស្តែង (ជោគជ័យ/បរាជ័យ) ត្រឹមត្រូវ ១០០%\n• បន្ថយ Semaphore Concurrency មកត្រឹម 8 និងបង្កើន Retry ដល់ 3 ដង ដើម្បីការពារ Rate-limiting",
   "download_url": "https://github.com/leng121212/Trabekprey_Updates-Auto-Run-2-/releases/latest/download/Trabekprey_Dubbing_Ultra_2.exe",
-  "installer_url": "https://github.com/leng121212/Trabekprey_Updates-Auto-Run-2-/releases/latest/download/Trabekprey_Dubbing_Ultra_2_Setup_v2.1.9.exe"
+  "installer_url": "https://github.com/leng121212/Trabekprey_Updates-Auto-Run-2-/releases/latest/download/Trabekprey_Dubbing_Ultra_2_Setup_v2.2.0.exe"
 }
