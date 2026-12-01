@@ -1,8 +1,8 @@
 {
-  "version": "2.2.0",
-  "name": "Trabekprey-Dubbing Ultra 2 v2.2.0",
-  "release_date": "2026-10-14",
-  "changelog": "• ធ្វើបច្ចុប្បន្នភាព EdgeTTS ទៅកាន់ v7.3.1 ដោះស្រាយបញ្ហា 0/N Cues (WebSocket Handshake 403 Forbidden)\n• ជួសជុលបញ្ហា Demucs [WinError 1114] c10.dll ដោយរៀបចំ Pre-load PyTorch មុន PyQt5 និង Fallback CPU\n• កែសម្រួលប្រព័ន្ធជូនដំណឹងបញ្ចប់ការងារឱ្យបង្ហាញស្ថានភាពជាក់ស្តែង (ជោគជ័យ/បរាជ័យ) ត្រឹមត្រូវ ១០០%\n• បន្ថយ Semaphore Concurrency មកត្រឹម 8 និងបង្កើន Retry ដល់ 3 ដង ដើម្បីការពារ Rate-limiting",
+  "version": "2.3.0",
+  "name": "Trabekprey-Dubbing Ultra 2 v2.3.0",
+  "release_date": "2026-12-01",
+  "changelog": "• ផ្លាស់ប្តូរប្រព័ន្ធ License មកប្រើ Offline Device-Bound License ជាមួយ Admin Activate Key (Auto Run 02 - Trabekprey Translate Voice)\n• លុបចោលការភ្ជាប់ Login Google / Gmail OAuth ចាស់ទាំងស្រុង ងាយស្រួល និងរហ័សជាងមុន\n• បង្ហាញ Code ម៉ាស៊ីនទម្រង់ XXXX-XXXX-XXXX-XXXX (ឧទាហរណ៍៖ XNAB-MANJ-8GHS-0PHS) ដោយ Code មួយប្រើបានតែមួយ Device ប៉ុណ្ណោះ\n• ផ្ទៀងផ្ទាត់ RSA-2048 ទាំង Code ម៉ាស៊ីន និង Gmail របស់ User យ៉ាងតឹងរ៉ឹង (ខុស Gmail ឬខុសម៉ាស៊ីនមិនអាច Activate បានទេ)",
   "download_url": "https://github.com/leng121212/Trabekprey_Updates-Auto-Run-2-/releases/latest/download/Trabekprey_Dubbing_Ultra_2.exe",
-  "installer_url": "https://github.com/leng121212/Trabekprey_Updates-Auto-Run-2-/releases/latest/download/Trabekprey_Dubbing_Ultra_2_Setup_v2.2.0.exe"
+  "installer_url": "https://github.com/leng121212/Trabekprey_Updates-Auto-Run-2-/releases/latest/download/Trabekprey_Dubbing_Ultra_2_Setup_v2.3.0.exe"
 }
